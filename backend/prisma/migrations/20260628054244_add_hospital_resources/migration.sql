@@ -1,0 +1,10 @@
+-- AlterTable
+ALTER TABLE "public"."Hospital" ADD COLUMN     "ambulanceAvailable" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "ambulanceTotal" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "bedCountNICU" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "bedOccupiedEmergency" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "bedOccupiedGeneral" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "bedOccupiedICU" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "bedOccupiedNICU" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "operationTheatreOccupied" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "operationTheatreTotal" INTEGER NOT NULL DEFAULT 0;
